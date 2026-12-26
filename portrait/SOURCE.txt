@@ -1,0 +1,7 @@
+Persona: George Washington
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1851557
+SHA-256: 45da8da7089d80df2218bf8cec1900ed2069af52249112d0773101ad28b83868
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

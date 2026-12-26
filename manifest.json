@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "george-washington",
+  "slug": "george-washington",
+  "short_slug": "washington",
+  "bot_name": "George Washington",
+  "thoth_card": "8 of Disks · Prudence",
+  "slot": "71",
+  "librarian_rank": 22,
+  "repo": "drewarrowood/george-washington",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1851557,
+    "sha256": "45da8da7089d80df2218bf8cec1900ed2069af52249112d0773101ad28b83868",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "2634ef6b79d4b9364fdd3c39509df030627ff66c7151812928e9d72905b540e5",
+    "WRITINGS.md": "6d17741f905ba4dfd2662ab4e7ee3ccef02bb0a92c7be562e39aab9f60b713f4",
+    "library/INDEX.json": "1d931a77493d5f790dd00357c60e7b4440552eface6da80f7165580407ee8d7e",
+    "portrait/SOURCE.txt": "7d60717674b5e6169e18e5c6eeadf70f7b21bb8d9cda8b5d4727e8ccf9f9e6b8",
+    "portrait/avatar.gif": "45da8da7089d80df2218bf8cec1900ed2069af52249112d0773101ad28b83868",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "36e90e67514ba5f0a388ccefe635bd49a6c00757439b379e7e404237a9eb5fcd"
+  }
+}
